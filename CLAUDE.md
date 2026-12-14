@@ -14,7 +14,8 @@ Wagtail 2.16 · Django 4.0 · Python 3.10인 이 저장소를 **Wagtail 8.1 · D
 | 폴더 | 역할 | Claude 권한 |
 |---|---|---|
 | `bakerydemo/notes/` | 메모: 요청 · 체크리스트 · 차이 분석 · 문제 기록 | 묻지 않고 쓴다 |
-| `tests/expected/` | 테스트 기대값 | 고치지 않는다 |
+| `baseline/wagtail-2.16/` | 테스트 기대값: 2022 원본(Wagtail 2.16)이 실제로 낸 출력 | 고치지 않는다 |
+| `.venv/` | 원본 가상환경(Python 3.10 · Wagtail 2.16 · Django 4.0) | 고치지 않는다(실행만 한다) |
 | `requirements/` | 의존성 판 | 고칠 때마다 묻는다 |
 | `.claude/` | 스킬 · 권한 설정 | 고칠 때마다 묻는다 |
 
@@ -40,5 +41,5 @@ Wagtail 2.16 · Django 4.0 · Python 3.10인 이 저장소를 **Wagtail 8.1 · D
 ## 공통 규칙
 
 - 목표 판(Wagtail 8.1 · Django 6 · Python 3.12)으로 한 번에 올린다. 중간 판을 하나씩 거쳐 가지 않는다.
-- 테스트가 실패하면 테스트와 기대값(`tests/expected/`)은 그대로 두고 멈춘 뒤 보고한다.
+- 테스트가 실패하면 테스트와 기대값(`baseline/wagtail-2.16/`)은 그대로 두고 멈춘 뒤 보고한다.
 - 커밋과 태그는 사람이 한다. `git commit` · `git tag`를 하지 않는다.

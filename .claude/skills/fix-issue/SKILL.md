@@ -17,7 +17,7 @@ disable-model-invocation: true
 - 시작할 때 CLAUDE.md 「공통 규칙」 · 「폴더」 · 「실행 환경」 절을 열어 읽는다. 목표 판으로 한 번에 올리기, 테스트가 실패했을 때 할 일, 커밋은 그 절을 따른다. 지킬 기능은 CLAUDE.md 첫 표 아래 줄(`request.md` 「유지할 기능」의 동작은 바꾸지 않는다)을 따른다.
 - 고치는 범위와 방법: ⚠ CLAUDE.md에 없음.
 - 고치는 파일은 입력의 원인 분석 결과에 있는 **바꿀 파일**뿐이다(추천안을 적는 자리는 ⚠ CLAUDE.md에 없음). 바꿀 파일 밖을 고쳐야 할 것 같으면 고치지 말고 먼저 묻는다.
-- 기준선 · 기록 스크립트(`baseline/*.py`) · 기대값은 고치지 않는다. ⚠ CLAUDE.md와 어긋남: CLAUDE.md 「폴더」는 기대값을 `tests/expected/`라고 하는데, 그 폴더는 없고 기대값은 문제 기록 「기준선」 줄이 가리키는 폴더에 있다.
+- CLAUDE.md 「폴더」에서 「고치지 않는다」인 곳(기대값 `baseline/wagtail-2.16/` · 원본 가상환경 `.venv/`)과 기록 스크립트(`baseline/*.py`)는 고치지 않는다.
 - 테스트나 기준선이 틀려 보이면 고치지 말고 먼저 묻는다(그 항목 · 2022 출력 · 지금 나오는 값을 보여 준다).
 - `requirements/` · `.claude/` 고치기, 패키지 설치, 가상환경 만들기는 할 때마다 묻는다(CLAUDE.md 「폴더」 · `.claude/settings.json`).
 - 중간 판을 깔아야만 되는 상황이 오면 멈추고 보고한다(CLAUDE.md 「공통 규칙」).
@@ -38,7 +38,7 @@ disable-model-invocation: true
 
 - `.claude/settings.local.json`을 고치기 전에 묻는다(CLAUDE.md 「폴더」 — `.claude/`는 고칠 때마다 묻는다). 승인받으면 `permissions`에 다음을 **더한다**(있는 규칙은 그대로 둔다):
   - `allow`: 바꿀 파일마다 `Edit(<경로>)`
-  - `deny`: 기대값 폴더. `.claude/settings.json`이 이미 `Edit(/tests/expected/**)` · `Edit(/baseline/wagtail-2.16/**)`로 막고 있으면 더하지 않는다.
+  - `deny`: 기대값 폴더와 원본 가상환경. `.claude/settings.json`이 이미 `Edit(/baseline/wagtail-2.16/**)` · `Edit(/.venv/**)`로 막고 있으면 더하지 않는다.
 - 더한 규칙을 적어 두었다가 5에서 그 규칙만 뺀다.
 
 ### 3. 작업을 하나씩 고치고 검사한다

@@ -16,7 +16,7 @@ disable-model-invocation: true
 
 - **맞다고 볼 값은 2022 원본이 실제로 낸 출력이다.** 문제 기록(`bakerydemo/notes/problems.md`) 「기준선」 줄이 가리키는 폴더의 기록이다. 업무 규칙으로 계산하지 않고, 올린 뒤의 화면에서 베끼지 않는다. 기준선에 없는 값을 지어내지 않는다.
 - 회귀 확인이 실패했을 때 할 일: CLAUDE.md 「공통 규칙」(테스트와 기대값은 그대로 두고 멈춘 뒤 보고한다).
-- 고치지 않을 파일: CLAUDE.md 「폴더」의 기대값 폴더와 기준선 폴더. ⚠ CLAUDE.md와 어긋남: CLAUDE.md는 기대값을 `tests/expected/`라고 하는데, 그 폴더는 없고 기대값은 기준선 폴더에 있다.
+- 고치지 않을 파일: CLAUDE.md 「폴더」에서 「고치지 않는다」인 곳(기대값 `baseline/wagtail-2.16/` · 원본 가상환경 `.venv/`).
 - 확인할 것과 하지 않을 것, 바꿀 코드를 쓰는 곳마다 실행하기: ⚠ CLAUDE.md에 없음.
 - 파일 이름 · 테스트 이름 · 테스트 위 주석 · ★의 뜻: ⚠ CLAUDE.md에 없음(「이름 규칙」 절이 없다). 실패 메시지와 제공 테스트 도구: ⚠ CLAUDE.md에 없음. 이 저장소에 있는 기록 도구는 `baseline/capture_db.py` · `baseline/capture_http.py`다.
 - 보고는 CLAUDE.md 「보고 형식」을 따른다.
