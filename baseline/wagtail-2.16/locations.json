@@ -1,0 +1,259 @@
+{
+  "captured_at_server_local": "2026-12-14T16:51:36",
+  "index_links": [
+    "/locations/akranes/",
+    "/locations/new-york/",
+    "/locations/hofn/",
+    "/locations/reykjavik/",
+    "/locations/wellington/",
+    "/locations/london/"
+  ],
+  "pages": {
+    "/locations/akranes/": {
+      "title": "Akranes",
+      "hours": [
+        {
+          "datetime": "MON: 09:00 - 18:00 UTC",
+          "day": "MON",
+          "hours": "9 a.m. - 6 p.m."
+        },
+        {
+          "datetime": "TUES: 09:00 - 20:00 UTC",
+          "day": "TUES",
+          "hours": "9 a.m. - 8 p.m."
+        },
+        {
+          "datetime": "WED: 06:00 - 18:00 UTC",
+          "day": "WED",
+          "hours": "6 a.m. - 6 p.m."
+        },
+        {
+          "datetime": "THUR: 09:00 - 22:00 UTC",
+          "day": "THUR",
+          "hours": "9 a.m. - 10 p.m."
+        },
+        {
+          "datetime": "FRI: 09:00 - 18:00 UTC",
+          "day": "FRI",
+          "hours": "9 a.m. - 6 p.m."
+        },
+        {
+          "datetime": "SAT: 09:00 - 13:00 UTC",
+          "day": "SAT",
+          "hours": "9 a.m. - 1 p.m."
+        },
+        {
+          "datetime": "SUN: -- - -- UTC",
+          "day": "SUN",
+          "hours": "Closed"
+        }
+      ],
+      "status_text": "This location is currently open"
+    },
+    "/locations/new-york/": {
+      "title": "Hof",
+      "hours": [
+        {
+          "datetime": "MON: 08:00 - 18:00 UTC",
+          "day": "MON",
+          "hours": "8 a.m. - 6 p.m."
+        },
+        {
+          "datetime": "TUES: 08:00 - 20:00 UTC",
+          "day": "TUES",
+          "hours": "8 a.m. - 8 p.m."
+        },
+        {
+          "datetime": "WED: 08:00 - 20:00 UTC",
+          "day": "WED",
+          "hours": "8 a.m. - 8 p.m."
+        },
+        {
+          "datetime": "THUR: 08:00 - 17:00 UTC",
+          "day": "THUR",
+          "hours": "8 a.m. - 5 p.m."
+        },
+        {
+          "datetime": "FRI: 08:00 - 17:00 UTC",
+          "day": "FRI",
+          "hours": "8 a.m. - 5 p.m."
+        },
+        {
+          "datetime": "SAT: -- - -- UTC",
+          "day": "SAT",
+          "hours": "Closed"
+        },
+        {
+          "datetime": "SUN: -- - -- UTC",
+          "day": "SUN",
+          "hours": "Closed"
+        }
+      ],
+      "status_text": "This location is currently open"
+    },
+    "/locations/hofn/": {
+      "title": "Höfn",
+      "hours": [
+        {
+          "datetime": "MON: 09:00 - 18:00 UTC",
+          "day": "MON",
+          "hours": "9 a.m. - 6 p.m."
+        },
+        {
+          "datetime": "TUES: 09:00 - 20:00 UTC",
+          "day": "TUES",
+          "hours": "9 a.m. - 8 p.m."
+        },
+        {
+          "datetime": "WED: 06:00 - 18:00 UTC",
+          "day": "WED",
+          "hours": "6 a.m. - 6 p.m."
+        },
+        {
+          "datetime": "THUR: 09:00 - 22:00 UTC",
+          "day": "THUR",
+          "hours": "9 a.m. - 10 p.m."
+        },
+        {
+          "datetime": "FRI: 09:00 - 18:00 UTC",
+          "day": "FRI",
+          "hours": "9 a.m. - 6 p.m."
+        },
+        {
+          "datetime": "SAT: 09:00 - 13:00 UTC",
+          "day": "SAT",
+          "hours": "9 a.m. - 1 p.m."
+        },
+        {
+          "datetime": "SUN: -- - -- UTC",
+          "day": "SUN",
+          "hours": "Closed"
+        }
+      ],
+      "status_text": "This location is currently open"
+    },
+    "/locations/reykjavik/": {
+      "title": "Reykjavik",
+      "hours": [
+        {
+          "datetime": "MON: 09:00 - 18:00 UTC",
+          "day": "MON",
+          "hours": "9 a.m. - 6 p.m."
+        },
+        {
+          "datetime": "TUES: 09:00 - 20:00 UTC",
+          "day": "TUES",
+          "hours": "9 a.m. - 8 p.m."
+        },
+        {
+          "datetime": "WED: 06:00 - 18:00 UTC",
+          "day": "WED",
+          "hours": "6 a.m. - 6 p.m."
+        },
+        {
+          "datetime": "THUR: 09:00 - 22:00 UTC",
+          "day": "THUR",
+          "hours": "9 a.m. - 10 p.m."
+        },
+        {
+          "datetime": "FRI: 09:00 - 18:00 UTC",
+          "day": "FRI",
+          "hours": "9 a.m. - 6 p.m."
+        },
+        {
+          "datetime": "SAT: 09:00 - 13:00 UTC",
+          "day": "SAT",
+          "hours": "9 a.m. - 1 p.m."
+        },
+        {
+          "datetime": "SUN: -- - -- UTC",
+          "day": "SUN",
+          "hours": "Closed"
+        }
+      ],
+      "status_text": "This location is currently open"
+    },
+    "/locations/wellington/": {
+      "title": "Selfoss",
+      "hours": [
+        {
+          "datetime": "MON: 08:00 - 18:00 UTC",
+          "day": "MON",
+          "hours": "8 a.m. - 6 p.m."
+        },
+        {
+          "datetime": "TUES: -- - -- UTC",
+          "day": "TUES",
+          "hours": "Closed"
+        },
+        {
+          "datetime": "WED: 09:00 - 18:00 UTC",
+          "day": "WED",
+          "hours": "9 a.m. - 6 p.m."
+        },
+        {
+          "datetime": "THUR: 09:00 - 18:00 UTC",
+          "day": "THUR",
+          "hours": "9 a.m. - 6 p.m."
+        },
+        {
+          "datetime": "FRI: 09:00 - 18:00 UTC",
+          "day": "FRI",
+          "hours": "9 a.m. - 6 p.m."
+        },
+        {
+          "datetime": "SAT: 07:00 - 13:00 UTC",
+          "day": "SAT",
+          "hours": "7 a.m. - 1 p.m."
+        },
+        {
+          "datetime": "SUN: -- - -- UTC",
+          "day": "SUN",
+          "hours": "Closed"
+        }
+      ],
+      "status_text": "This location is currently open"
+    },
+    "/locations/london/": {
+      "title": "Vik",
+      "hours": [
+        {
+          "datetime": "MON: 06:00 - 20:00 UTC",
+          "day": "MON",
+          "hours": "6 a.m. - 8 p.m."
+        },
+        {
+          "datetime": "TUES: 05:00 - 21:00 UTC",
+          "day": "TUES",
+          "hours": "5 a.m. - 9 p.m."
+        },
+        {
+          "datetime": "WED: 08:00 - 18:00 UTC",
+          "day": "WED",
+          "hours": "8 a.m. - 6 p.m."
+        },
+        {
+          "datetime": "THUR: 07:00 - 19:00 UTC",
+          "day": "THUR",
+          "hours": "7 a.m. - 7 p.m."
+        },
+        {
+          "datetime": "FRI: -- - -- UTC",
+          "day": "FRI",
+          "hours": "Closed"
+        },
+        {
+          "datetime": "SAT: 07:00 - 19:00 UTC",
+          "day": "SAT",
+          "hours": "7 a.m. - 7 p.m."
+        },
+        {
+          "datetime": "SUN: 09:00 - 12:00 UTC",
+          "day": "SUN",
+          "hours": "9 a.m. - noon"
+        }
+      ],
+      "status_text": "This location is currently open"
+    }
+  }
+}

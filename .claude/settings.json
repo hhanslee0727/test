@@ -1,0 +1,72 @@
+{
+  "language": "korean",
+  "permissions": {
+    "defaultMode": "default",
+    "allow": [
+      "Edit(/bakerydemo/notes/**)",
+
+      "Bash(git status*)",
+      "PowerShell(git status*)",
+      "Bash(git diff*)",
+      "PowerShell(git diff*)",
+      "Bash(git log*)",
+      "PowerShell(git log*)",
+      "Bash(git show*)",
+      "PowerShell(git show*)",
+      "Bash(git ls-files*)",
+      "PowerShell(git ls-files*)",
+
+      "Bash(.venv/Scripts/python.exe manage.py test)",
+      "Bash(.venv/Scripts/python.exe manage.py test *)",
+      "Bash(./.venv/Scripts/python.exe manage.py test)",
+      "Bash(./.venv/Scripts/python.exe manage.py test *)",
+      "PowerShell(.\\\\.venv\\\\Scripts\\\\python.exe manage.py test)",
+      "PowerShell(.\\\\.venv\\\\Scripts\\\\python.exe manage.py test *)",
+
+      "Bash(.venv/Scripts/python.exe manage.py check)",
+      "Bash(.venv/Scripts/python.exe manage.py check *)",
+      "Bash(./.venv/Scripts/python.exe manage.py check)",
+      "Bash(./.venv/Scripts/python.exe manage.py check *)",
+      "PowerShell(.\\\\.venv\\\\Scripts\\\\python.exe manage.py check)",
+      "PowerShell(.\\\\.venv\\\\Scripts\\\\python.exe manage.py check *)",
+
+      "Bash(.venv/Scripts/python.exe manage.py makemigrations --check --dry-run)",
+      "Bash(.venv/Scripts/python.exe manage.py makemigrations --check --dry-run *)",
+      "Bash(./.venv/Scripts/python.exe manage.py makemigrations --check --dry-run)",
+      "Bash(./.venv/Scripts/python.exe manage.py makemigrations --check --dry-run *)",
+      "PowerShell(.\\\\.venv\\\\Scripts\\\\python.exe manage.py makemigrations --check --dry-run)",
+      "PowerShell(.\\\\.venv\\\\Scripts\\\\python.exe manage.py makemigrations --check --dry-run *)"
+    ],
+    "ask": [
+      "Edit(/requirements/**)",
+      "Edit(/.claude/**)",
+
+      "Bash(*pip install*)",
+      "PowerShell(*pip install*)",
+
+      "Bash(*-m venv*)",
+      "PowerShell(*-m venv*)",
+      "Bash(*virtualenv*)",
+      "PowerShell(*virtualenv*)",
+      "Bash(*uv venv*)",
+      "PowerShell(*uv venv*)"
+    ],
+    "deny": [
+      "Edit(/tests/expected/**)",
+      "Edit(/baseline/wagtail-2.16/**)",
+
+      "Bash(git commit*)",
+      "PowerShell(git commit*)",
+      "Bash(git tag*)",
+      "PowerShell(git tag*)",
+      "Bash(git push*)",
+      "PowerShell(git push*)",
+      "Bash(git reset --hard*)",
+      "PowerShell(git reset --hard*)",
+      "Bash(git reset *--hard*)",
+      "PowerShell(git reset *--hard*)",
+      "Bash(git clean*)",
+      "PowerShell(git clean*)"
+    ]
+  }
+}

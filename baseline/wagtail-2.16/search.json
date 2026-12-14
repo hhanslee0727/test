@@ -1,0 +1,178 @@
+{
+  "bread": {
+    "results": [
+      {
+        "kind": "Bread",
+        "title": "Bagel",
+        "href": "/breads/bagel/"
+      },
+      {
+        "kind": "Bread",
+        "title": "Black bread",
+        "href": "/breads/black-bread/"
+      },
+      {
+        "kind": "Blog post:",
+        "title": "Bread and Circuses",
+        "href": "/blog/bread-circuses/"
+      },
+      {
+        "kind": "Blog post:",
+        "title": "The Great Icelandic Baking Show",
+        "href": "/blog/icelandic-baking/"
+      },
+      {
+        "kind": "Blog post:",
+        "title": "The Joy of (Baking) Soda",
+        "href": "/blog/joy-baking-soda/"
+      },
+      {
+        "kind": "Blog post:",
+        "title": "The Greatest Thing Since Sliced Bread",
+        "href": "/blog/sliced-bread/"
+      }
+    ],
+    "empty_text": null
+  },
+  "yeast": {
+    "results": [
+      {
+        "kind": "Blog post:",
+        "title": "Tracking Wild Yeast",
+        "href": "/blog/wild-yeast/"
+      }
+    ],
+    "empty_text": null
+  },
+  "baking": {
+    "results": [
+      {
+        "kind": "Bread",
+        "title": "Bammy",
+        "href": "/breads/bammy/"
+      },
+      {
+        "kind": "Blog post:",
+        "title": "Tracking Wild Yeast",
+        "href": "/blog/wild-yeast/"
+      },
+      {
+        "kind": "Blog post:",
+        "title": "Bread and Circuses",
+        "href": "/blog/bread-circuses/"
+      },
+      {
+        "kind": "Blog post:",
+        "title": "The Great Icelandic Baking Show",
+        "href": "/blog/icelandic-baking/"
+      },
+      {
+        "kind": "Blog post:",
+        "title": "The Joy of (Baking) Soda",
+        "href": "/blog/joy-baking-soda/"
+      }
+    ],
+    "empty_text": null
+  },
+  "london": {
+    "results": [],
+    "empty_text": "No results found"
+  },
+  "york": {
+    "results": [],
+    "empty_text": "No results found"
+  },
+  "anpan": {
+    "results": [
+      {
+        "kind": "Bread",
+        "title": "Anpan",
+        "href": "/breads/anpan/"
+      }
+    ],
+    "empty_text": null
+  },
+  "iceland": {
+    "results": [
+      {
+        "kind": "Location:",
+        "title": "Hof",
+        "href": "/locations/new-york/"
+      },
+      {
+        "kind": "Location:",
+        "title": "Reykjavik",
+        "href": "/locations/reykjavik/"
+      },
+      {
+        "kind": "Location:",
+        "title": "Vik",
+        "href": "/locations/london/"
+      },
+      {
+        "kind": "Location:",
+        "title": "Selfoss",
+        "href": "/locations/wellington/"
+      },
+      {
+        "kind": "Location:",
+        "title": "Höfn",
+        "href": "/locations/hofn/"
+      },
+      {
+        "kind": "Location:",
+        "title": "Akranes",
+        "href": "/locations/akranes/"
+      },
+      {
+        "kind": "Blog post:",
+        "title": "The Great Icelandic Baking Show",
+        "href": "/blog/icelandic-baking/"
+      }
+    ],
+    "empty_text": null
+  },
+  "soda": {
+    "results": [
+      {
+        "kind": "Bread",
+        "title": "Bammy",
+        "href": "/breads/bammy/"
+      },
+      {
+        "kind": "Blog post:",
+        "title": "Bread and Circuses",
+        "href": "/blog/bread-circuses/"
+      },
+      {
+        "kind": "Blog post:",
+        "title": "The Great Icelandic Baking Show",
+        "href": "/blog/icelandic-baking/"
+      },
+      {
+        "kind": "Blog post:",
+        "title": "The Joy of (Baking) Soda",
+        "href": "/blog/joy-baking-soda/"
+      }
+    ],
+    "empty_text": null
+  },
+  "france": {
+    "results": [],
+    "empty_text": "No results found"
+  },
+  "sourdough": {
+    "results": [
+      {
+        "kind": "Blog post:",
+        "title": "The Greatest Thing Since Sliced Bread",
+        "href": "/blog/sliced-bread/"
+      }
+    ],
+    "empty_text": null
+  },
+  "zzzz-no-match": {
+    "results": [],
+    "empty_text": "No results found"
+  }
+}

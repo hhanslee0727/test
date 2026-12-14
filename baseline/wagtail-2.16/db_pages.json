@@ -1,0 +1,1804 @@
+[
+  {
+    "id": 1,
+    "path": "0001",
+    "depth": 1,
+    "url": null,
+    "type": "wagtailcore.page",
+    "fields": {
+      "id": 1,
+      "path": "0001",
+      "depth": 1,
+      "numchild": 1,
+      "translation_key": "8f4ccd5d-564c-40de-a6e2-405df590dee7",
+      "locale": 1,
+      "title": "Root",
+      "slug": "root",
+      "content_type": 1,
+      "live": true,
+      "owner": null,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null
+    },
+    "children": {
+      "group_permissions": [
+        {
+          "group": 1,
+          "permission_type": "add"
+        },
+        {
+          "group": 1,
+          "permission_type": "edit"
+        },
+        {
+          "group": 1,
+          "permission_type": "publish"
+        },
+        {
+          "group": 2,
+          "permission_type": "add"
+        },
+        {
+          "group": 2,
+          "permission_type": "edit"
+        },
+        {
+          "group": 1,
+          "permission_type": "lock"
+        },
+        {
+          "group": 1,
+          "permission_type": "unlock"
+        }
+      ]
+    }
+  },
+  {
+    "id": 60,
+    "path": "00010002",
+    "depth": 2,
+    "url": "/",
+    "type": "base.homepage",
+    "fields": {
+      "id": 60,
+      "path": "00010002",
+      "depth": 2,
+      "numchild": 6,
+      "translation_key": "70cf2491-bd49-43f8-a4e8-51a3a196266f",
+      "locale": 1,
+      "title": "Welcome to the Wagtail Bakery!",
+      "slug": "home",
+      "content_type": 10,
+      "live": true,
+      "owner": null,
+      "seo_title": "Home",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "image": 9,
+      "hero_text": "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+      "hero_cta": "Learn more about Wagtail",
+      "hero_cta_link": 76,
+      "body": [
+        {
+          "type": "paragraph_block",
+          "value": "<p><b>Bread</b> is a <a href=\"https://en.wikipedia.org/wiki/Staple_food\">staple food</a> prepared from a <a href=\"https://en.wikipedia.org/wiki/Dough\">dough</a> of <a href=\"https://en.wikipedia.org/wiki/Flour\">flour</a> and <a href=\"https://en.wikipedia.org/wiki/Water\">water</a>, usually by <a href=\"https://en.wikipedia.org/wiki/Baking\">baking</a>. Throughout recorded history it has been popular around the world and is one of the oldest artificial foods, having been of importance since the dawn of <a href=\"https://en.wikipedia.org/wiki/Agriculture#History\">agriculture</a>.</p><p>Proportions of types of flour and other ingredients vary widely, as do modes of preparation. As a result, types, shapes, sizes, and textures of breads differ around the world. Bread may be <a href=\"https://en.wikipedia.org/wiki/Leaven\">leavened</a> by processes such as reliance on naturally occurring <a href=\"https://en.wikipedia.org/wiki/Sourdough\">sourdough</a> microbes, chemicals, industrially produced yeast, or high-pressure aeration. Some bread is cooked before it can leaven, including for traditional or religious reasons. Non-cereal ingredients such as fruits, nuts and fats may be included. Commercial bread commonly contains additives to improve flavor, texture, color, shelf life, and ease of manufacturing.</p>",
+          "id": "65dc2277-6df4-442c-b4b8-caa17491477f"
+        }
+      ],
+      "promo_image": 37,
+      "promo_title": "Our most excellent bread",
+      "promo_text": "<p>There's a lot that we can say about our bread but frankly we think you need to taste it to believe it. Crafted from lines of Python, Django and the old staples of HTML, CSS and JS we think you'll love what we're baking. With our demonstrations across our fair Island you're never far from a treat. Come visit us whenever you're nearby.</p>",
+      "featured_section_1_title": "Breads",
+      "featured_section_1": 3,
+      "featured_section_2_title": "Locations",
+      "featured_section_2": 63,
+      "featured_section_3_title": "Blog",
+      "featured_section_3": 61
+    },
+    "children": {
+      "sites_rooted_here": [
+        {
+          "hostname": "127.0.0.1",
+          "port": 8000,
+          "site_name": "Wagtail Bakery",
+          "is_default_site": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "path": "000100020001",
+    "depth": 3,
+    "url": "/breads/",
+    "type": "breads.breadsindexpage",
+    "fields": {
+      "id": 3,
+      "path": "000100020001",
+      "depth": 3,
+      "numchild": 11,
+      "translation_key": "3e4bfb6b-ee37-42df-b557-7c9f64b3581e",
+      "locale": 1,
+      "title": "Breads",
+      "slug": "breads",
+      "content_type": 19,
+      "live": true,
+      "owner": null,
+      "seo_title": "",
+      "show_in_menus": true,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "We feature outlandishly delicious breads sourced from every continent (except Antarctica)",
+      "image": 9
+    },
+    "children": {}
+  },
+  {
+    "id": 34,
+    "path": "0001000200010003",
+    "depth": 4,
+    "url": "/breads/anadama-bread/",
+    "type": "breads.breadpage",
+    "fields": {
+      "id": 34,
+      "path": "0001000200010003",
+      "depth": 4,
+      "numchild": 0,
+      "translation_key": "0f09095f-75cc-4d61-a5e7-38effdbd8a2b",
+      "locale": 1,
+      "title": "Anadama",
+      "slug": "anadama-bread",
+      "content_type": 18,
+      "live": true,
+      "owner": null,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "It is not readily agreed exactly when or where the bread originated, except it existed before 1850 in Rockport, Massachusetts. It is thought to have come from the local fishing community, but it may have come through the Finnish community of local stonecutters.",
+      "image": 26,
+      "body": [],
+      "origin": 3,
+      "bread_type": 4,
+      "ingredients": []
+    },
+    "children": {}
+  },
+  {
+    "id": 35,
+    "path": "0001000200010004",
+    "depth": 4,
+    "url": "/breads/anpan/",
+    "type": "breads.breadpage",
+    "fields": {
+      "id": 35,
+      "path": "0001000200010004",
+      "depth": 4,
+      "numchild": 0,
+      "translation_key": "eb0c6878-ff27-4596-adc7-d53135dad240",
+      "locale": 1,
+      "title": "Anpan",
+      "slug": "anpan",
+      "content_type": 18,
+      "live": true,
+      "owner": null,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "Anpan was first made in 1875, during the Meiji period, by a man called Yasubei Kimura, a samurai who lost his job with the rise of the conscript Imperial Army and the dissolution of the samurai as a social class.",
+      "image": 34,
+      "body": [],
+      "origin": 4,
+      "bread_type": 5,
+      "ingredients": []
+    },
+    "children": {}
+  },
+  {
+    "id": 36,
+    "path": "0001000200010005",
+    "depth": 4,
+    "url": "/breads/appam-hoppers/",
+    "type": "breads.breadpage",
+    "fields": {
+      "id": 36,
+      "path": "0001000200010005",
+      "depth": 4,
+      "numchild": 0,
+      "translation_key": "cb7106df-84d7-4591-bdf3-d3d99427a052",
+      "locale": 1,
+      "title": "Appam",
+      "slug": "appam-hoppers",
+      "content_type": 18,
+      "live": true,
+      "owner": null,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "Appam is a type of pancake made with fermented rice batter and coconut milk. It is a common food in Kerala, Tamil Nadu and Sri Lanka. It is eaten most frequently for breakfast or dinner.",
+      "image": 28,
+      "body": [],
+      "origin": 5,
+      "bread_type": 6,
+      "ingredients": []
+    },
+    "children": {}
+  },
+  {
+    "id": 37,
+    "path": "0001000200010006",
+    "depth": 4,
+    "url": "/breads/arepa/",
+    "type": "breads.breadpage",
+    "fields": {
+      "id": 37,
+      "path": "0001000200010006",
+      "depth": 4,
+      "numchild": 0,
+      "translation_key": "ef8f2c11-df92-4e64-befd-acd921ae70e5",
+      "locale": 1,
+      "title": "Arepa",
+      "slug": "arepa",
+      "content_type": 18,
+      "live": true,
+      "owner": null,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "Arepa  is a type of food made of ground maize dough or cooked flour prominent in the cuisine of Colombia and Venezuela.",
+      "image": 29,
+      "body": [],
+      "origin": 6,
+      "bread_type": 7,
+      "ingredients": []
+    },
+    "children": {}
+  },
+  {
+    "id": 39,
+    "path": "0001000200010008",
+    "depth": 4,
+    "url": "/breads/bagel/",
+    "type": "breads.breadpage",
+    "fields": {
+      "id": 39,
+      "path": "0001000200010008",
+      "depth": 4,
+      "numchild": 0,
+      "translation_key": "337efca2-addd-4ef1-a92c-b5b43c01f56b",
+      "locale": 1,
+      "title": "Bagel",
+      "slug": "bagel",
+      "content_type": 18,
+      "live": true,
+      "owner": null,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "Though the origins of bagels are somewhat obscure, it is known that they were widely consumed in eastern European Jewish communities from the 17th century.",
+      "image": 30,
+      "body": [],
+      "origin": 8,
+      "bread_type": 4,
+      "ingredients": []
+    },
+    "children": {}
+  },
+  {
+    "id": 40,
+    "path": "0001000200010009",
+    "depth": 4,
+    "url": "/breads/baguette-french-stick-french-bread/",
+    "type": "breads.breadpage",
+    "fields": {
+      "id": 40,
+      "path": "0001000200010009",
+      "depth": 4,
+      "numchild": 0,
+      "translation_key": "262ab814-d47c-4d4a-be1d-6672c11b9a42",
+      "locale": 1,
+      "title": "Baguette",
+      "slug": "baguette-french-stick-french-bread",
+      "content_type": 18,
+      "live": true,
+      "owner": null,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "A baguette has a diameter of about 5 or 6 centimetres  and a usual length of about 65 centimetres (26 in), although a baguette can be up to a metre (39 in) long.",
+      "image": 31,
+      "body": [],
+      "origin": 9,
+      "bread_type": 4,
+      "ingredients": []
+    },
+    "children": {}
+  },
+  {
+    "id": 42,
+    "path": "000100020001000B",
+    "depth": 4,
+    "url": "/breads/bammy/",
+    "type": "breads.breadpage",
+    "fields": {
+      "id": 42,
+      "path": "000100020001000B",
+      "depth": 4,
+      "numchild": 0,
+      "translation_key": "4042dd06-5766-40fa-8810-5cd365eb7b48",
+      "locale": 1,
+      "title": "Bammy",
+      "slug": "bammy",
+      "content_type": 18,
+      "live": true,
+      "owner": null,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "Bammies, like wheat bread and tortillas, are served at any meal or consumed as a snack.",
+      "image": 32,
+      "body": [],
+      "origin": 11,
+      "bread_type": 2,
+      "ingredients": []
+    },
+    "children": {}
+  },
+  {
+    "id": 49,
+    "path": "000100020001000I",
+    "depth": 4,
+    "url": "/breads/bazin/",
+    "type": "breads.breadpage",
+    "fields": {
+      "id": 49,
+      "path": "000100020001000I",
+      "depth": 4,
+      "numchild": 0,
+      "translation_key": "80d7c029-45b4-4436-86e9-edbf69813efd",
+      "locale": 1,
+      "title": "Bazin",
+      "slug": "bazin",
+      "content_type": 18,
+      "live": true,
+      "owner": null,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "When consumed, bazin may be \"crumpled and eaten with the fingers.\"",
+      "image": 33,
+      "body": [],
+      "origin": 18,
+      "bread_type": 11,
+      "ingredients": []
+    },
+    "children": {}
+  },
+  {
+    "id": 53,
+    "path": "000100020001000M",
+    "depth": 4,
+    "url": "/breads/bhakri/",
+    "type": "breads.breadpage",
+    "fields": {
+      "id": 53,
+      "path": "000100020001000M",
+      "depth": 4,
+      "numchild": 0,
+      "translation_key": "8e0bc86a-dd41-4908-b092-1d9e3b7ce037",
+      "locale": 1,
+      "title": "Bhakri",
+      "slug": "bhakri",
+      "content_type": 18,
+      "live": true,
+      "owner": null,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "Bhakri  is a round flat unleavened bread often used in the cuisine of the state of mainly Maharashtra, but also in Gujarat.",
+      "image": 40,
+      "body": [],
+      "origin": 21,
+      "bread_type": 14,
+      "ingredients": []
+    },
+    "children": {}
+  },
+  {
+    "id": 57,
+    "path": "000100020001000Q",
+    "depth": 4,
+    "url": "/breads/black-bread/",
+    "type": "breads.breadpage",
+    "fields": {
+      "id": 57,
+      "path": "000100020001000Q",
+      "depth": 4,
+      "numchild": 0,
+      "translation_key": "9c6f8c8b-b5fb-46d9-9d7c-5ec8e3bada70",
+      "locale": 1,
+      "title": "Black bread",
+      "slug": "black-bread",
+      "content_type": 18,
+      "live": true,
+      "owner": null,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "Rye bread is a type of bread made with various proportions of flour from rye grain",
+      "image": 39,
+      "body": [],
+      "origin": 12,
+      "bread_type": 16,
+      "ingredients": []
+    },
+    "children": {}
+  },
+  {
+    "id": 59,
+    "path": "000100020001000S",
+    "depth": 4,
+    "url": "/breads/bolani/",
+    "type": "breads.breadpage",
+    "fields": {
+      "id": 59,
+      "path": "000100020001000S",
+      "depth": 4,
+      "numchild": 0,
+      "translation_key": "094d5bfc-311f-42cb-8d4a-249248d2699b",
+      "locale": 1,
+      "title": "Bolani",
+      "slug": "bolani",
+      "content_type": 18,
+      "live": true,
+      "owner": null,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "Perakai is made for special occasions like birthday parties, engagement parties or holidays.",
+      "image": 36,
+      "body": [],
+      "origin": 24,
+      "bread_type": 2,
+      "ingredients": []
+    },
+    "children": {}
+  },
+  {
+    "id": 63,
+    "path": "000100020003",
+    "depth": 3,
+    "url": "/locations/",
+    "type": "locations.locationsindexpage",
+    "fields": {
+      "id": 63,
+      "path": "000100020003",
+      "depth": 3,
+      "numchild": 6,
+      "translation_key": "c976f25d-31f0-4386-bf5a-e85825e40b62",
+      "locale": 1,
+      "title": "Locations",
+      "slug": "locations",
+      "content_type": 24,
+      "live": true,
+      "owner": null,
+      "seo_title": "",
+      "show_in_menus": true,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "You can find our fine bakeries in friendly cities all over the world.",
+      "image": 10
+    },
+    "children": {}
+  },
+  {
+    "id": 64,
+    "path": "0001000200030001",
+    "depth": 4,
+    "url": "/locations/new-york/",
+    "type": "locations.locationpage",
+    "fields": {
+      "id": 64,
+      "path": "0001000200030001",
+      "depth": 4,
+      "numchild": 0,
+      "translation_key": "1ab77264-cf63-4bfb-b8ae-d3461ef30573",
+      "locale": 1,
+      "title": "Hof",
+      "slug": "new-york",
+      "content_type": 23,
+      "live": true,
+      "owner": null,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa chups bonbon cake pie caramels. Pie gingerbread cake caramels chocolate cake tiramisu wafer.",
+      "image": 46,
+      "body": [
+        {
+          "type": "paragraph_block",
+          "value": "<p><br/></p><p>Chocolate bar I love marzipan chupa chups soufflé chocolate bar. Biscuit caramels lollipop cookie. Macaroon I love tart pudding topping I love. Jujubes macaroon gummies pudding icing cake pastry. Candy canes candy chocolate cake I love chocolate carrot cake halvah. I love croissant I love donut. Chocolate sweet chocolate cake cotton candy soufflé caramels pie tiramisu I love. Lemon drops topping caramels. Pudding candy cotton candy gingerbread jelly beans jelly-o tiramisu cotton candy soufflé. Cake bear claw cupcake pastry gummi bears cake.</p>",
+          "id": "9c90bf01-4e50-4529-9154-76be611deb07"
+        },
+        {
+          "type": "heading_block",
+          "value": {
+            "heading_text": "Never say no to more",
+            "size": "h3"
+          },
+          "id": "195d704c-d28d-4390-a786-241d845c9f23"
+        },
+        {
+          "type": "paragraph_block",
+          "value": "<p>Muffin wafer chocolate cake bonbon icing chupa chups cupcake. Pudding dragée soufflé icing caramels chupa chups sweet muffin. Pastry fruitcake pastry dessert chupa chups. Sugar plum wafer chupa chups tootsie roll candy chocolate bar soufflé sesame snaps jelly-o. Dessert macaroon jelly fruitcake jujubes marshmallow cake. Gummies soufflé cotton candy candy pastry powder topping muffin cotton candy. I love jelly beans I love I love chocolate cake fruitcake oat cake dragée dessert.</p><p>Chupa chups marzipan pie caramels cotton candy jelly-o. Pie sweet cake soufflé apple pie cake. Chocolate cake chupa chups bear claw cotton candy. I love marshmallow chocolate sweet I love. Dragée donut cotton candy jujubes ice cream. Marshmallow gummies gingerbread marzipan. Caramels tootsie roll cake. Macaroon chocolate liquorice ice cream. Candy biscuit chupa chups chocolate cake cake danish. Sesame snaps I love macaroon cupcake bear claw chocolate cake I love candy canes.</p>",
+          "id": "c1c58993-50be-4827-9e77-a08a6ab5f140"
+        }
+      ],
+      "address": "Hof 2,\r\nLækjarhús,\r\n785 Öræfi,\r\nIceland",
+      "lat_long": "63.9095213,-16.7093877"
+    },
+    "children": {
+      "hours_of_operation": [
+        {
+          "sort_order": 0,
+          "day": "MON",
+          "opening_time": "08:00:00",
+          "closing_time": "18:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 1,
+          "day": "TUES",
+          "opening_time": "08:00:00",
+          "closing_time": "20:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 2,
+          "day": "WED",
+          "opening_time": "08:00:00",
+          "closing_time": "20:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 3,
+          "day": "THUR",
+          "opening_time": "08:00:00",
+          "closing_time": "17:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 4,
+          "day": "FRI",
+          "opening_time": "08:00:00",
+          "closing_time": "17:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 5,
+          "day": "SAT",
+          "opening_time": null,
+          "closing_time": null,
+          "closed": true
+        },
+        {
+          "sort_order": 6,
+          "day": "SUN",
+          "opening_time": null,
+          "closing_time": null,
+          "closed": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 65,
+    "path": "0001000200030002",
+    "depth": 4,
+    "url": "/locations/reykjavik/",
+    "type": "locations.locationpage",
+    "fields": {
+      "id": 65,
+      "path": "0001000200030002",
+      "depth": 4,
+      "numchild": 0,
+      "translation_key": "871ceaf9-b639-427a-a7eb-0731e1ba83c7",
+      "locale": 1,
+      "title": "Reykjavik",
+      "slug": "reykjavik",
+      "content_type": 23,
+      "live": true,
+      "owner": null,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o macaroon tootsie roll ice cream. Biscuit caramels apple pie. Marshmallow lollipop gingerbread chocolate powder ice cream tootsie roll.",
+      "image": 45,
+      "body": [
+        {
+          "type": "paragraph_block",
+          "value": "<p><br/></p><p>Gingerbread jujubes pudding lollipop cake sweet pudding biscuit. Dessert sweet roll gummies. Pudding jujubes powder macaroon. Lollipop sweet roll jelly-o tiramisu chupa chups marzipan tart cookie. Macaroon tootsie roll lemon drops. Fruitcake macaroon liquorice bonbon chocolate bar caramels donut pastry. Wafer candy canes jujubes powder gummi bears candy canes biscuit pastry oat cake. Halvah pastry lemon drops gummi bears lemon drops powder. Tart lollipop bonbon apple pie sugar plum gummies cake.</p><p>Soufflé sweet roll caramels toffee. Ice cream cotton candy jelly-o sweet roll sugar plum dessert chupa chups. Dragée ice cream chocolate cake candy canes sugar plum pudding cheesecake. Tart jelly beans liquorice ice cream gummi bears lollipop tiramisu. Ice cream pie sweet roll liquorice. Tiramisu jujubes lollipop chocolate tiramisu. Cotton candy jelly cake lemon drops lollipop. Tootsie roll chocolate bar jelly-o cookie wafer cookie toffee pastry. Sugar plum chocolate bar jelly beans gummies jujubes sweet chocolate cake.</p><p></p>",
+          "id": "60b44f46-fc2c-4983-a49f-71170978ae2d"
+        }
+      ],
+      "address": "Laugavegur 36,\r\n101 Reykjavík,\r\nIceland",
+      "lat_long": "64.144018, -21.950953"
+    },
+    "children": {
+      "hours_of_operation": [
+        {
+          "sort_order": 0,
+          "day": "MON",
+          "opening_time": "09:00:00",
+          "closing_time": "18:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 1,
+          "day": "TUES",
+          "opening_time": "09:00:00",
+          "closing_time": "20:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 2,
+          "day": "WED",
+          "opening_time": "06:00:00",
+          "closing_time": "18:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 3,
+          "day": "THUR",
+          "opening_time": "09:00:00",
+          "closing_time": "22:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 4,
+          "day": "FRI",
+          "opening_time": "09:00:00",
+          "closing_time": "18:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 5,
+          "day": "SAT",
+          "opening_time": "09:00:00",
+          "closing_time": "13:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 6,
+          "day": "SUN",
+          "opening_time": null,
+          "closing_time": null,
+          "closed": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 66,
+    "path": "0001000200030003",
+    "depth": 4,
+    "url": "/locations/london/",
+    "type": "locations.locationpage",
+    "fields": {
+      "id": 66,
+      "path": "0001000200030003",
+      "depth": 4,
+      "numchild": 0,
+      "translation_key": "989536dc-b90c-4bef-b901-567221781893",
+      "locale": 1,
+      "title": "Vik",
+      "slug": "london",
+      "content_type": 23,
+      "live": true,
+      "owner": null,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "Chocolate bar tiramisu toffee. Topping pie powder candy canes jujubes liquorice. Apple pie muffin marshmallow tiramisu powder cotton candy topping. Apple pie tiramisu marshmallow sesame snaps.",
+      "image": 47,
+      "body": [
+        {
+          "type": "paragraph_block",
+          "value": "<p><br/></p><p>Cupcake ipsum dolor sit. Amet cake bear claw cheesecake marshmallow donut topping. Bonbon tootsie roll tiramisu dragée. Sweet macaroon gummies tootsie roll toffee cupcake jujubes gingerbread. Chocolate bar cupcake danish muffin donut cookie soufflé carrot cake. Cake cake macaroon muffin sesame snaps marzipan apple pie cheesecake.</p>",
+          "id": "fb1448e5-f3b2-4f00-96a2-1198c90881d0"
+        },
+        {
+          "type": "heading_block",
+          "value": {
+            "heading_text": "Now with sugar",
+            "size": "h3"
+          },
+          "id": "f7aef91c-6d9e-4e71-9390-f171136c1582"
+        },
+        {
+          "type": "paragraph_block",
+          "value": "<p>Chocolate caramels cupcake jelly beans icing gummi bears fruitcake gingerbread. Cupcake dragée tootsie roll cheesecake chocolate. Jelly lemon drops lemon drops chocolate. Sesame snaps chocolate bar cheesecake tiramisu gummi bears sweet sesame snaps wafer. Pie cake macaroon sugar plum toffee icing. Bonbon sweet roll cupcake sesame snaps toffee candy fruitcake.</p><p>Cupcake cupcake soufflé jelly beans chocolate cake lemon drops. Dessert chocolate bar cotton candy. Pastry icing oat cake wafer. Marshmallow topping gummies cotton candy cake gingerbread. Donut macaroon carrot cake. Pie candy canes cupcake powder marzipan. Sweet oat cake jelly beans apple pie ice cream. Brownie caramels chupa chups marzipan. Biscuit biscuit croissant fruitcake pastry pastry.</p>",
+          "id": "a82513dc-b3b7-4e3a-90f8-81f279b74705"
+        }
+      ],
+      "address": "Klettsvegi 1,\r\n870 Vík,\r\nIceland",
+      "lat_long": "63.419061,-19.0064982"
+    },
+    "children": {
+      "hours_of_operation": [
+        {
+          "sort_order": 0,
+          "day": "MON",
+          "opening_time": "06:00:00",
+          "closing_time": "20:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 1,
+          "day": "TUES",
+          "opening_time": "05:00:00",
+          "closing_time": "21:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 2,
+          "day": "WED",
+          "opening_time": "08:00:00",
+          "closing_time": "18:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 3,
+          "day": "THUR",
+          "opening_time": "07:00:00",
+          "closing_time": "19:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 4,
+          "day": "FRI",
+          "opening_time": null,
+          "closing_time": null,
+          "closed": true
+        },
+        {
+          "sort_order": 5,
+          "day": "SAT",
+          "opening_time": "07:00:00",
+          "closing_time": "19:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 6,
+          "day": "SUN",
+          "opening_time": "09:00:00",
+          "closing_time": "12:00:00",
+          "closed": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 67,
+    "path": "0001000200030004",
+    "depth": 4,
+    "url": "/locations/wellington/",
+    "type": "locations.locationpage",
+    "fields": {
+      "id": 67,
+      "path": "0001000200030004",
+      "depth": 4,
+      "numchild": 0,
+      "translation_key": "d55fdea0-dda1-4ad1-a69b-bd05ab730ddf",
+      "locale": 1,
+      "title": "Selfoss",
+      "slug": "wellington",
+      "content_type": 23,
+      "live": true,
+      "owner": null,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "Gummies dessert cake pastry jujubes cotton candy apple pie chocolate bar muffin. Bonbon soufflé icing brownie cheesecake candy canes. Sesame snaps chocolate pudding soufflé powder pastry pastry jelly beans. Chocolate cake caramels gingerbread bear claw gingerbread jelly-o.",
+      "image": 44,
+      "body": [
+        {
+          "type": "paragraph_block",
+          "value": "<p>Jelly-o marzipan fruitcake. Candy marshmallow candy canes macaroon marshmallow marshmallow sesame snaps. Cookie croissant wafer jelly beans. Bonbon sesame snaps danish chocolate bar. Pudding marzipan tootsie roll lollipop sesame snaps soufflé fruitcake. Tootsie roll jujubes cookie chocolate topping cupcake. Pudding cake gummies chupa chups jelly beans gingerbread sesame snaps gummi bears gummies. Chocolate chupa chups jelly candy canes carrot cake croissant ice cream. Bonbon sugar plum jelly beans cake tiramisu. Carrot cake gummies carrot cake macaroon wafer cake cupcake.</p><p>Jelly-o candy canes macaroon chocolate cake cheesecake cake lollipop cookie. Halvah candy topping sugar plum topping sesame snaps cotton candy topping. Sesame snaps brownie chocolate cake. Lemon drops sweet roll cookie dragée chocolate bar sugar plum jelly-o. Liquorice toffee jujubes chocolate cake cheesecake biscuit. Marshmallow chocolate bar oat cake wafer soufflé brownie fruitcake. Oat cake icing cheesecake liquorice caramels.</p>",
+          "id": "e3ccaa7f-7386-45e2-a8fa-7a5d01f5e593"
+        },
+        {
+          "type": "heading_block",
+          "value": {
+            "heading_text": "An awesome heading",
+            "size": "h3"
+          },
+          "id": "6314a98c-f4f1-4215-a6dd-c282a0e805ea"
+        },
+        {
+          "type": "paragraph_block",
+          "value": "<p>Brownie marzipan marshmallow tart pudding carrot cake. Cheesecake jelly beans gingerbread lollipop. Marshmallow tiramisu jelly beans apple pie gingerbread candy bonbon carrot cake. Pastry candy gummies danish pudding topping. Tart jelly-o chocolate wafer pastry brownie chocolate bar oat cake. Cookie sugar plum liquorice jelly beans. Sweet jujubes candy canes sweet chocolate chocolate cookie chocolate cookie. Cookie pudding toffee tart.</p>",
+          "id": "122052be-c39a-41da-9231-b5fceb2fbbe7"
+        }
+      ],
+      "address": "Eyravegur,\r\n800 Selfoss,\r\nIceland",
+      "lat_long": "63.9375899, -21.0419085"
+    },
+    "children": {
+      "hours_of_operation": [
+        {
+          "sort_order": 0,
+          "day": "MON",
+          "opening_time": "08:00:00",
+          "closing_time": "18:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 1,
+          "day": "TUES",
+          "opening_time": null,
+          "closing_time": null,
+          "closed": true
+        },
+        {
+          "sort_order": 2,
+          "day": "WED",
+          "opening_time": "09:00:00",
+          "closing_time": "18:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 3,
+          "day": "THUR",
+          "opening_time": "09:00:00",
+          "closing_time": "18:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 4,
+          "day": "FRI",
+          "opening_time": "09:00:00",
+          "closing_time": "18:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 5,
+          "day": "SAT",
+          "opening_time": "07:00:00",
+          "closing_time": "13:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 6,
+          "day": "SUN",
+          "opening_time": null,
+          "closing_time": null,
+          "closed": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 78,
+    "path": "0001000200030005",
+    "depth": 4,
+    "url": "/locations/hofn/",
+    "type": "locations.locationpage",
+    "fields": {
+      "id": 78,
+      "path": "0001000200030005",
+      "depth": 4,
+      "numchild": 0,
+      "translation_key": "5e0c1360-8fcb-472d-9e46-5e00dba92496",
+      "locale": 1,
+      "title": "Höfn",
+      "slug": "hofn",
+      "content_type": 23,
+      "live": true,
+      "owner": 3,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o macaroon tootsie roll ice cream. Biscuit caramels apple pie. Marshmallow lollipop gingerbread chocolate powder ice cream tootsie roll.",
+      "image": 48,
+      "body": [
+        {
+          "type": "paragraph_block",
+          "value": "<p><br/></p><p>Gingerbread jujubes pudding lollipop cake sweet pudding biscuit. Dessert sweet roll gummies. Pudding jujubes powder macaroon. Lollipop sweet roll jelly-o tiramisu chupa chups marzipan tart cookie. Macaroon tootsie roll lemon drops. Fruitcake macaroon liquorice bonbon chocolate bar caramels donut pastry. Wafer candy canes jujubes powder gummi bears candy canes biscuit pastry oat cake. Halvah pastry lemon drops gummi bears lemon drops powder. Tart lollipop bonbon apple pie sugar plum gummies cake.</p><p>Soufflé sweet roll caramels toffee. Ice cream cotton candy jelly-o sweet roll sugar plum dessert chupa chups. Dragée ice cream chocolate cake candy canes sugar plum pudding cheesecake. Tart jelly beans liquorice ice cream gummi bears lollipop tiramisu. Ice cream pie sweet roll liquorice. Tiramisu jujubes lollipop chocolate tiramisu. Cotton candy jelly cake lemon drops lollipop. Tootsie roll chocolate bar jelly-o cookie wafer cookie toffee pastry. Sugar plum chocolate bar jelly beans gummies jujubes sweet chocolate cake.</p><p></p>",
+          "id": "0780659b-6730-4d9d-a42d-a2cff56a210f"
+        }
+      ],
+      "address": "Hafnarbraut,\r\n780 Höfn í Hornafirði,\r\nIceland",
+      "lat_long": "64.2518583,-15.2037097"
+    },
+    "children": {
+      "hours_of_operation": [
+        {
+          "sort_order": 0,
+          "day": "MON",
+          "opening_time": "09:00:00",
+          "closing_time": "18:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 1,
+          "day": "TUES",
+          "opening_time": "09:00:00",
+          "closing_time": "20:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 2,
+          "day": "WED",
+          "opening_time": "06:00:00",
+          "closing_time": "18:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 3,
+          "day": "THUR",
+          "opening_time": "09:00:00",
+          "closing_time": "22:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 4,
+          "day": "FRI",
+          "opening_time": "09:00:00",
+          "closing_time": "18:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 5,
+          "day": "SAT",
+          "opening_time": "09:00:00",
+          "closing_time": "13:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 6,
+          "day": "SUN",
+          "opening_time": null,
+          "closing_time": null,
+          "closed": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 79,
+    "path": "0001000200030006",
+    "depth": 4,
+    "url": "/locations/akranes/",
+    "type": "locations.locationpage",
+    "fields": {
+      "id": 79,
+      "path": "0001000200030006",
+      "depth": 4,
+      "numchild": 0,
+      "translation_key": "3817e13e-4dc7-4e91-a001-03cbca09ff49",
+      "locale": 1,
+      "title": "Akranes",
+      "slug": "akranes",
+      "content_type": 23,
+      "live": true,
+      "owner": 3,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o macaroon tootsie roll ice cream. Biscuit caramels apple pie. Marshmallow lollipop gingerbread chocolate powder ice cream tootsie roll.",
+      "image": 49,
+      "body": [
+        {
+          "type": "paragraph_block",
+          "value": "<p><br/></p><p>Gingerbread jujubes pudding lollipop cake sweet pudding biscuit. Dessert sweet roll gummies. Pudding jujubes powder macaroon. Lollipop sweet roll jelly-o tiramisu chupa chups marzipan tart cookie. Macaroon tootsie roll lemon drops. Fruitcake macaroon liquorice bonbon chocolate bar caramels donut pastry. Wafer candy canes jujubes powder gummi bears candy canes biscuit pastry oat cake. Halvah pastry lemon drops gummi bears lemon drops powder. Tart lollipop bonbon apple pie sugar plum gummies cake.</p><p>Soufflé sweet roll caramels toffee. Ice cream cotton candy jelly-o sweet roll sugar plum dessert chupa chups. Dragée ice cream chocolate cake candy canes sugar plum pudding cheesecake. Tart jelly beans liquorice ice cream gummi bears lollipop tiramisu. Ice cream pie sweet roll liquorice. Tiramisu jujubes lollipop chocolate tiramisu. Cotton candy jelly cake lemon drops lollipop. Tootsie roll chocolate bar jelly-o cookie wafer cookie toffee pastry. Sugar plum chocolate bar jelly beans gummies jujubes sweet chocolate cake.</p><p></p>",
+          "id": "5379abf6-0d57-4235-a2db-f0c7c8fd6e65"
+        }
+      ],
+      "address": "Skagabraut 43,\r\n300 Akranes,\r\nIceland",
+      "lat_long": "64.3214253,-22.0674947"
+    },
+    "children": {
+      "hours_of_operation": [
+        {
+          "sort_order": 0,
+          "day": "MON",
+          "opening_time": "09:00:00",
+          "closing_time": "18:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 1,
+          "day": "TUES",
+          "opening_time": "09:00:00",
+          "closing_time": "20:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 2,
+          "day": "WED",
+          "opening_time": "06:00:00",
+          "closing_time": "18:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 3,
+          "day": "THUR",
+          "opening_time": "09:00:00",
+          "closing_time": "22:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 4,
+          "day": "FRI",
+          "opening_time": "09:00:00",
+          "closing_time": "18:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 5,
+          "day": "SAT",
+          "opening_time": "09:00:00",
+          "closing_time": "13:00:00",
+          "closed": false
+        },
+        {
+          "sort_order": 6,
+          "day": "SUN",
+          "opening_time": null,
+          "closing_time": null,
+          "closed": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 61,
+    "path": "000100020004",
+    "depth": 3,
+    "url": "/blog/",
+    "type": "blog.blogindexpage",
+    "fields": {
+      "id": 61,
+      "path": "000100020004",
+      "depth": 3,
+      "numchild": 6,
+      "translation_key": "dec51235-37fe-4453-90c1-e677140929ff",
+      "locale": 1,
+      "title": "Blog",
+      "slug": "blog",
+      "content_type": 13,
+      "live": true,
+      "owner": null,
+      "seo_title": "Wagtail Bakeries Blog",
+      "show_in_menus": true,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "Welcome to our blog",
+      "image": 11
+    },
+    "children": {}
+  },
+  {
+    "id": 62,
+    "path": "0001000200040001",
+    "depth": 4,
+    "url": "/blog/wild-yeast/",
+    "type": "blog.blogpage",
+    "fields": {
+      "id": 62,
+      "path": "0001000200040001",
+      "depth": 4,
+      "numchild": 0,
+      "translation_key": "efe0dd18-5592-44bd-a04f-4a963a5976a3",
+      "locale": 1,
+      "title": "Tracking Wild Yeast",
+      "slug": "wild-yeast",
+      "content_type": 14,
+      "live": true,
+      "owner": null,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal species that can take both forms (depending on temperature or other conditions) are called dimorphic fungi (\"dimorphic\" means \"having two forms\").",
+      "image": 21,
+      "body": [
+        {
+          "type": "paragraph_block",
+          "value": "<p>Yeasts are eukaryotic, single-celled microorganisms classified as members of the fungus kingdom. The yeast lineage[which?] originated hundreds of millions of years ago, and 1,500 species are currently identified.[1][2][3] They are estimated to constitute 1% of all described fungal species.[4] Yeasts are unicellular organisms which evolved from multicellular ancestors,[5] with some species having the ability to develop multicellular characteristics by forming strings of connected budding cells known as pseudohyphae or false hyphae.[6] Yeast sizes vary greatly, depending on species and environment, typically measuring 3–4 µm in diameter, although some yeasts can grow to 40 µm in size.[7] Most yeasts reproduce asexually by mitosis, and many do so by the asymmetric division process known as budding.</p><h3>Contrast with Molds</h3><p>Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal species that can take both forms (depending on temperature or other conditions) are called dimorphic fungi (\"dimorphic\" means \"having two forms\").<br/></p><p>By fermentation, the yeast species Saccharomyces cerevisiae converts carbohydrates to carbon dioxide and alcohols – for thousands of years the carbon dioxide has been used in baking and the alcohol in alcoholic beverages.[8] It is also a centrally important model organism in modern cell biology research, and is one of the most thoroughly researched eukaryotic microorganisms. Researchers have used it to gather information about the biology of the eukaryotic cell and ultimately human biology.[9] Other species of yeasts, such as Candida albicans, are opportunistic pathogens and can cause infections in humans. Yeasts have recently been used to generate electricity in microbial fuel cells,[10] and produce ethanol for the biofuel industry.<br/></p><p>Yeasts do not form a single taxonomic or phylogenetic grouping. The term \"yeast\" is often taken as a synonym for Saccharomyces cerevisiae,[11] but the phylogenetic diversity of yeasts is shown by their placement in two separate phyla: the Ascomycota and the Basidiomycota. The budding yeasts (\"true yeasts\") are classified in the order Saccharomycetales,[12] within the phylum Ascomycota.<br/></p>",
+          "id": "8d04343e-0396-4166-be30-ec909b0e0f57"
+        },
+        {
+          "type": "image_block",
+          "value": {
+            "image": 39,
+            "attribution": "Creative Commons",
+            "caption": "Raised Yummy"
+          },
+          "id": "93d15e7c-0727-47f4-8b54-277cbc57ad63"
+        }
+      ],
+      "subtitle": "The art of cultivating yeast",
+      "date_published": "2019-01-12",
+      "tags": [
+        "fermentation",
+        "yeast"
+      ]
+    },
+    "children": {
+      "blog_person_relationship": [
+        {
+          "sort_order": 0,
+          "people": 1
+        }
+      ],
+      "tagged_items": [
+        {
+          "tag": 3
+        },
+        {
+          "tag": 4
+        }
+      ]
+    }
+  },
+  {
+    "id": 68,
+    "path": "0001000200040002",
+    "depth": 4,
+    "url": "/blog/bread-circuses/",
+    "type": "blog.blogpage",
+    "fields": {
+      "id": 68,
+      "path": "0001000200040002",
+      "depth": 4,
+      "numchild": 0,
+      "translation_key": "943fd9e5-03f0-415e-9a59-772cc1d1676b",
+      "locale": 1,
+      "title": "Bread and Circuses",
+      "slug": "bread-circuses",
+      "content_type": 14,
+      "live": true,
+      "owner": null,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "Baking is a method of cooking food that uses prolonged dry heat, normally in an oven, but also in hot ashes, or on hot stones. The most common baked item is bread but many other types of foods are baked.",
+      "image": 22,
+      "body": [
+        {
+          "type": "paragraph_block",
+          "value": "<p>Heat is <b>gradually</b> transferred \"from the surface of cakes, cookies, and breads to their centre. As heat travels through it transforms batters and doughs into baked goods with a firm dry crust and a softer centre\".[2] Baking can be combined with grilling to produce a hybrid barbecue variant by using both methods simultaneously, or one after the other. Baking is related to barbecuing because the concept of the masonry oven is similar to that of a smoke pit.</p>",
+          "id": "43377954-289d-4907-b0c5-dc365f8f0ed3"
+        },
+        {
+          "type": "image_block",
+          "value": {
+            "image": 24,
+            "attribution": "Creative Commons",
+            "caption": "Soda Bread"
+          },
+          "id": "b506c60b-b868-46f7-bd8e-d03fc6753675"
+        },
+        {
+          "type": "paragraph_block",
+          "value": "<p>Because of historical social and familial roles, <a href=\"https://en.wikipedia.org/wiki/Baking\">baking</a> has traditionally been performed at home by women for domestic consumption and by men in bakeries and restaurants for local consumption. When production was industrialized, baking was automated by machines in large factories. The art of baking remains a fundamental skill and is important for nutrition, as baked goods, especially breads, are a common but important food, both from an economic and cultural point of view. A person who prepares baked goods as a profession is called a baker.</p>",
+          "id": "ec5859c5-3a93-4c38-8b7f-231093cdf7b8"
+        },
+        {
+          "type": "image_block",
+          "value": {
+            "image": 12,
+            "attribution": "",
+            "caption": ""
+          },
+          "id": "b50032fa-68cd-4220-b83d-62af14957512"
+        }
+      ],
+      "subtitle": "The art of baking",
+      "date_published": "2019-02-14",
+      "tags": [
+        "fire",
+        "yeast"
+      ]
+    },
+    "children": {
+      "blog_person_relationship": [
+        {
+          "sort_order": 0,
+          "people": 2
+        }
+      ],
+      "tagged_items": [
+        {
+          "tag": 3
+        },
+        {
+          "tag": 13
+        }
+      ]
+    }
+  },
+  {
+    "id": 72,
+    "path": "0001000200040003",
+    "depth": 4,
+    "url": "/blog/icelandic-baking/",
+    "type": "blog.blogpage",
+    "fields": {
+      "id": 72,
+      "path": "0001000200040003",
+      "depth": 4,
+      "numchild": 0,
+      "translation_key": "474f8279-5fcb-4760-91cd-764c2cd34e5e",
+      "locale": 1,
+      "title": "The Great Icelandic Baking Show",
+      "slug": "icelandic-baking",
+      "content_type": 14,
+      "live": true,
+      "owner": 3,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through to the present.",
+      "image": 23,
+      "body": [
+        {
+          "type": "paragraph_block",
+          "value": "<p>Four grain types dominated in the Nordic countries: barley and rye are the oldest; wheat and oats are more recent. During the Iron Age (500 AD – 1050 AD), rye became the most commonly used grain, followed by barley and oats. Rye was also the most commonly used grain for bread up until the beginning of the 20th century. Today, older grain types such as emmer and spelt are once again being cultivated and new bread types are being developed from these grains.</p><p>Archaeological finds in Denmark indicate use of the two triticum (wheat) species, emmer and einkorn, during the Mesolithic Period (8900 BC – 3900 BC). There is no direct evidence of bread-making, but cereals have been crushed, cooked and served as porridge since at least 4,200 BC. During the Neolithic Period (3900 BC – 1800 BC), when agriculture was introduced, barley seems to have taken over to some extent, and ceramic plates apparently used for baking are found. Moulded cereals, with water added to make a dough and baked or fried in the shape of bread, are known as burial gifts in Iron Age graves (200 AD onwards) in the Mälardalen area of central Sweden. However, it is not certain that this bread was eaten; it could just have been a burial gift. During the Bronze Age (1800 BC – 500 AD), oats and the triticum species spelt seem to have been the most commonly used grains, and we see the first real ovens, probably used for baking small loaves and perhaps the first bread (probably around 400 AD).</p><p><br/></p>",
+          "id": "94e71fc6-2c55-4d1e-be6d-72b3aafc2077"
+        },
+        {
+          "type": "image_block",
+          "value": {
+            "image": 42,
+            "attribution": "Creative Commons",
+            "caption": "Baking Soda"
+          },
+          "id": "708d5333-5b09-4f3f-b9a6-e200215bf0db"
+        },
+        {
+          "type": "paragraph_block",
+          "value": "<p>Scandinavian soldiers in Roman times apparently learned baking techniques when working as mercenaries in the Roman army (200–400 AD). They subsequently took the technique home with them to show that they had been employed in high status work on the continent[citation needed]. Early Christian traditions promoted an interest in bread. Culturally, German traditions have influenced most of the bread types in the Nordic countries. In the eastern part of Finland, there is a cultural link to Russia and Slavic bread traditions.</p><p>In the Nordic countries, bread was the main part of a meal until the late 18th century. Four different bread regions can be found in the Nordic area in the late 19th century. In the south, soft rye bread dominated. Further north came crisp bread, usually baked with rye, then thin and crispy barley bread. In the far north, soft barley loaves dominated. During the 19th century, potatoes began to become the centrepiece of meals and bread was put aside as an extra source of carbohydrates in a meal. Bread still retained its key function for breakfast, as the open sandwich is a starter for most Nordic people today and potatoes are used as a centrepiece in lunches and dinners.</p>",
+          "id": "7d127233-6e54-420d-b0e0-e32330639168"
+        },
+        {
+          "type": "image_block",
+          "value": {
+            "image": 14,
+            "attribution": "Creative Commons",
+            "caption": "Fresh baked"
+          },
+          "id": "44fa9ca4-d395-4d20-84be-e5f23651b30a"
+        },
+        {
+          "type": "paragraph_block",
+          "value": "<p>A history of Nordic bread from around 1000 AD and some contemporary types and bread innovations is presented below. Countries are presented in alphabetic order (Denmark, Finland, Iceland, Norway and Sweden). The names of the bread types are mostly given in both the contemporary national language and in English.</p>",
+          "id": "b422e190-0839-4ef0-8c50-bcc6e7fd805f"
+        }
+      ],
+      "subtitle": "Viking bakeries and Norse donuts",
+      "date_published": "2019-03-21",
+      "tags": [
+        "fermentation",
+        "grain"
+      ]
+    },
+    "children": {
+      "blog_person_relationship": [
+        {
+          "sort_order": 0,
+          "people": 3
+        }
+      ],
+      "tagged_items": [
+        {
+          "tag": 8
+        },
+        {
+          "tag": 4
+        }
+      ]
+    }
+  },
+  {
+    "id": 73,
+    "path": "0001000200040004",
+    "depth": 4,
+    "url": "/blog/joy-baking-soda/",
+    "type": "blog.blogpage",
+    "fields": {
+      "id": 73,
+      "path": "0001000200040004",
+      "depth": 4,
+      "numchild": 0,
+      "translation_key": "dbb34f1d-9660-412a-be90-6f4bd416ba84",
+      "locale": 1,
+      "title": "The Joy of (Baking) Soda",
+      "slug": "joy-baking-soda",
+      "content_type": 14,
+      "live": true,
+      "owner": 3,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "During the early years of European settlement of the Americas, settlers and some groups of Indigenous peoples of the Americas used soda or pearl ash, more commonly known as potash (pot ash) or potassium carbonate, as a leavening agent (the forerunner to baking soda) in quick breads.",
+      "image": 42,
+      "body": [
+        {
+          "type": "paragraph_block",
+          "value": "<p>Since it has long been known and is widely used, the salt has many related names such as baking soda, bread soda, cooking soda, and bicarbonate of soda. In colloquial usage, the names sodium bicarbonate and bicarbonate of soda are often truncated. Forms such as sodium bicarb, bicarb soda, bicarbonate, bicarb, or even bica are common. The word saleratus, from Latin <i>sal æratus</i> meaning \"aerated salt\", was widely used in the 19th century for both sodium bicarbonate and potassium bicarbonate.</p>",
+          "id": "4f49dcd1-c434-413e-9f78-662900caa211"
+        },
+        {
+          "type": "image_block",
+          "value": {
+            "image": 15,
+            "attribution": "Creative Commons",
+            "caption": "Fresh baked"
+          },
+          "id": "6c3529f0-9ced-488c-bd59-e510391ba871"
+        },
+        {
+          "type": "paragraph_block",
+          "value": "<p>The prefix, bi, in bicarbonate comes from an outdated naming system and is based on the observation that there is twice as much carbonate (CO3) per sodium in <a href=\"https://en.wikipedia.org/wiki/Sodium_bicarbonate\">sodium bicarbonate</a> (NaHCO3) as there is carbonate per sodium in sodium carbonate (Na2CO3) and other carbonates. The modern way of analyzing the situation based on the exact chemical composition (which was unknown when the name sodium bicarbonate was coined) says this the other way around: there is half as much sodium in NaHCO3 as in Na2CO3 (Na versus Na2).</p>",
+          "id": "5e54f759-e578-4269-83a1-d593be62320e"
+        },
+        {
+          "type": "image_block",
+          "value": {
+            "image": 37,
+            "attribution": "Creative Commons",
+            "caption": "Cornucopia of Breads"
+          },
+          "id": "6f044cb7-dec4-431e-aeb5-29fe110b33cf"
+        }
+      ],
+      "subtitle": "The ingredients of traditional soda bread are flour, bread soda, salt, and buttermilk.",
+      "date_published": "2019-02-08",
+      "tags": [
+        "grain",
+        "soda",
+        "yeast"
+      ]
+    },
+    "children": {
+      "blog_person_relationship": [
+        {
+          "sort_order": 0,
+          "people": 3
+        },
+        {
+          "sort_order": 1,
+          "people": 1
+        }
+      ],
+      "tagged_items": [
+        {
+          "tag": 8
+        },
+        {
+          "tag": 9
+        },
+        {
+          "tag": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": 74,
+    "path": "0001000200040005",
+    "depth": 4,
+    "url": "/blog/sliced-bread/",
+    "type": "blog.blogpage",
+    "fields": {
+      "id": 74,
+      "path": "0001000200040005",
+      "depth": 4,
+      "numchild": 0,
+      "translation_key": "497de703-b38e-466d-91e4-0476066c0b57",
+      "locale": 1,
+      "title": "The Greatest Thing Since Sliced Bread",
+      "slug": "sliced-bread",
+      "content_type": 14,
+      "live": true,
+      "owner": 3,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "Sandwich bread (also referred to as sandwich loaf)  is bread that is prepared specifically to be used for the preparation of sandwiches.",
+      "image": 25,
+      "body": [
+        {
+          "type": "paragraph_block",
+          "value": "<p>Sandwich breads are produced in many varieties, such as white, whole wheat, sourdough, rye, multigrain and others. Sandwich bread may be formulated to slice easily,[8] cleanly or uniformly, and may have a fine crumb (the soft, inner part of bread) and a light texture.[4] Sandwich bread may be designed to have a balanced proportion of crumb and crust, whereby the bread holds and supports fillings in place and reduces drips and messiness. <a href=\"https://en.wikipedia.org/wiki/Sandwich_bread\">Some may be designed</a> to not become crumbly, hardened, dried or have too squishy a texture.</p>",
+          "id": "0e9e3079-24eb-4d96-b0d4-dfeecebfd3a6"
+        },
+        {
+          "type": "block_quote",
+          "value": {
+            "attribute_name": "Jim Davis",
+            "text": "Vegetables are a must on a diet. I suggest carrot cake, zucchini bread, and pumpkin pie."
+          },
+          "id": "9c50352c-f5d5-4714-a127-2d4703f9ffac"
+        },
+        {
+          "type": "image_block",
+          "value": {
+            "image": 35,
+            "attribution": "Creative Commons",
+            "caption": "Belgian Waffle"
+          },
+          "id": "0546e5e3-3477-4e73-b044-cb54c995eb80"
+        },
+        {
+          "type": "paragraph_block",
+          "value": "<p>Sandwich bread can refer to cross-sectionally square, sliced white and wheat bread, which has been described as \"perfectly designed for holding square luncheon meat\".[10] The bread used for preparing finger sandwiches is sometimes referred to as sandwich bread.[10] Pan de molde is a sandwich loaf.[11][12] Some sandwich breads are designed for use in the creation of specific types of sandwiches, such as the submarine sandwich.[13] For barbecuing, use of a high-quality white sandwich bread has been described as suitable for toasting over a fire.[14] Gluten-free sandwich bread may be prepared using gluten-free flour, teff flour.[15][16] and other ingredients.<br/></p><p>In the 1930s in the United States, the term sandwich loaf referred to sliced bread.[10] In contemporary times, U.S. consumers sometimes refer to white bread such as Wonder Bread as sandwich bread and sandwich loaf.[1] Wonder Bread produced and marketed a bread called Wonder Round sandwich bread, which was designed to be used with round-shaped cold cuts and other fillings such as eggs and hamburgers, but it was discontinued due to low consumer demand.[17] American sandwich breads have historically included some fat derived from the use of milk or oil to enrich the bread.</p>",
+          "id": "3da8b317-891c-47df-8484-02b3af0bfd18"
+        }
+      ],
+      "subtitle": "Innovation in the brick oven",
+      "date_published": "2019-02-02",
+      "tags": [
+        "baking",
+        "sandwich"
+      ]
+    },
+    "children": {
+      "blog_person_relationship": [
+        {
+          "sort_order": 0,
+          "people": 1
+        },
+        {
+          "sort_order": 1,
+          "people": 3
+        }
+      ],
+      "tagged_items": [
+        {
+          "tag": 10
+        },
+        {
+          "tag": 7
+        }
+      ]
+    }
+  },
+  {
+    "id": 77,
+    "path": "0001000200040006",
+    "depth": 4,
+    "url": "/blog/desserts-benefits/",
+    "type": "blog.blogpage",
+    "fields": {
+      "id": 77,
+      "path": "0001000200040006",
+      "depth": 4,
+      "numchild": 0,
+      "translation_key": "9f47aa60-8b22-4c8f-be69-b6655d8a07ca",
+      "locale": 1,
+      "title": "Desserts with Benefits",
+      "slug": "desserts-benefits",
+      "content_type": 14,
+      "live": true,
+      "owner": 3,
+      "seo_title": "",
+      "show_in_menus": false,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "A Boston cream pie is a yellow butter cake that is filled with custard or cream and topped with chocolate glaze.",
+      "image": 43,
+      "body": [
+        {
+          "type": "paragraph_block",
+          "value": "<p>Despite its name, it is in fact a cake, and not a pie.[2] The dessert acquired its name when cakes and pies were cooked in the same pans, and the words were used interchangeably.[3] In the latter part of the 19th century, this type of cake was variously called a \"cream pie\", a \"chocolate cream pie\", or a \"custard cake\".[3]</p><p>Owners of the Parker House Hotel in Boston claim that the Boston cream pie was first created at the hotel by Armenian-French chef M. Sanzian in 1856.[4] Called a \"Chocolate Cream Pie\", this cake consisted of two layers of French butter sponge cake filled with crème pâtissière and brushed with a rum syrup, its side coated with crème pâtissière overlain with toasted sliced almonds, and the top coated with chocolate fondant.[5] However, historians dispute this claim to primacy; while this cake may have been served then, there is no specific contemporaneous evidence of it, and custard-filled cake was already popular at that time.[3]</p>",
+          "id": "6a07f380-0d71-4b3e-b263-18584ddf82eb"
+        },
+        {
+          "type": "image_block",
+          "value": {
+            "image": 15,
+            "attribution": "Creative Commons",
+            "caption": "Central Bakery"
+          },
+          "id": "0d3435ff-3179-4aa9-b203-9e26e5bc20ae"
+        },
+        {
+          "type": "paragraph_block",
+          "value": "<p>The cake is likely derived from the Washington pie, a two-layer yellow cake filled with jam and topped with confectioner's sugar, for which pastry cream of custard eventually replaced the jam, and a chocolate glaze replaced the confectioner's sugar.[2] Today, the cake is topped with a chocolate glaze (such as ganache) and sometimes powdered sugar or a cherry.</p><p>The name first appeared in the 1872 Methodist Almanac.[3] Another early printed use of the term \"Boston cream pie\" occurred in the Granite Iron Ware Cook Book, printed in 1878.[2] The earliest known recipe of the modern variant was printed in Miss Parloa's Kitchen Companion in 1887 as \"Chocolate Cream Pie\".[2]</p>",
+          "id": "82ea9af8-eebf-4d3c-875d-bb082bc3b37d"
+        }
+      ],
+      "subtitle": "Banana toffee chocolate pie?",
+      "date_published": "2019-02-24",
+      "tags": [
+        "dessert"
+      ]
+    },
+    "children": {
+      "blog_person_relationship": [
+        {
+          "sort_order": 0,
+          "people": 2
+        }
+      ],
+      "tagged_items": [
+        {
+          "tag": 11
+        }
+      ]
+    }
+  },
+  {
+    "id": 70,
+    "path": "000100020005",
+    "depth": 3,
+    "url": "/gallery/",
+    "type": "base.gallerypage",
+    "fields": {
+      "id": 70,
+      "path": "000100020005",
+      "depth": 3,
+      "numchild": 0,
+      "translation_key": "bf49d850-8a40-4f9e-b7c1-58f8d334aaa2",
+      "locale": 1,
+      "title": "Gallery",
+      "slug": "gallery",
+      "content_type": 9,
+      "live": true,
+      "owner": 3,
+      "seo_title": "",
+      "show_in_menus": true,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "Some of our best-baked images, from around the world.",
+      "image": 23,
+      "body": [],
+      "collection": 2
+    },
+    "children": {}
+  },
+  {
+    "id": 69,
+    "path": "000100020006",
+    "depth": 3,
+    "url": "/contact-us/",
+    "type": "base.formpage",
+    "fields": {
+      "id": 69,
+      "path": "000100020006",
+      "depth": 3,
+      "numchild": 0,
+      "translation_key": "823873c3-f17b-4fab-9e36-4015ac6c7e42",
+      "locale": 1,
+      "title": "Contact Us",
+      "slug": "contact-us",
+      "content_type": 8,
+      "live": true,
+      "owner": null,
+      "seo_title": "",
+      "show_in_menus": true,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "to_address": "us@example.com",
+      "from_address": "you@example.com",
+      "subject": "Contact message from Wagtail Demo site",
+      "image": null,
+      "body": [
+        {
+          "type": "paragraph_block",
+          "value": "<p>We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site. </p><p>This form is for demo purposes only - email goes nowhere. Developers:  Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email.</p>",
+          "id": "1ee276ed-423d-4497-a998-2583c6cf5b95"
+        }
+      ],
+      "thank_you_text": "<p>Thanks!</p><p>We've received your message and will get back to you shortly.</p>"
+    },
+    "children": {
+      "form_fields": [
+        {
+          "sort_order": 0,
+          "clean_name": "subject",
+          "label": "Subject",
+          "field_type": "singleline",
+          "required": true,
+          "choices": "",
+          "default_value": "",
+          "help_text": ""
+        },
+        {
+          "sort_order": 1,
+          "clean_name": "your_name",
+          "label": "Your Name",
+          "field_type": "singleline",
+          "required": true,
+          "choices": "",
+          "default_value": "",
+          "help_text": ""
+        },
+        {
+          "sort_order": 2,
+          "clean_name": "your_email",
+          "label": "Your Email",
+          "field_type": "email",
+          "required": true,
+          "choices": "",
+          "default_value": "you@example.com",
+          "help_text": ""
+        },
+        {
+          "sort_order": 3,
+          "clean_name": "purpose",
+          "label": "Purpose",
+          "field_type": "dropdown",
+          "required": true,
+          "choices": "Comment, Question, Feedback",
+          "default_value": "",
+          "help_text": ""
+        },
+        {
+          "sort_order": 4,
+          "clean_name": "body",
+          "label": "Body",
+          "field_type": "multiline",
+          "required": true,
+          "choices": "",
+          "default_value": "",
+          "help_text": "What's on your mind?"
+        }
+      ]
+    }
+  },
+  {
+    "id": 76,
+    "path": "000100020007",
+    "depth": 3,
+    "url": "/about/",
+    "type": "base.standardpage",
+    "fields": {
+      "id": 76,
+      "path": "000100020007",
+      "depth": 3,
+      "numchild": 0,
+      "translation_key": "e39606d3-39fc-414c-a4c1-89c02c22f89d",
+      "locale": 1,
+      "title": "About",
+      "slug": "about",
+      "content_type": 12,
+      "live": true,
+      "owner": 3,
+      "seo_title": "",
+      "show_in_menus": true,
+      "search_description": "",
+      "go_live_at": null,
+      "expire_at": null,
+      "expired": false,
+      "alias_of": null,
+      "introduction": "Things to know about this demo site",
+      "image": 41,
+      "body": [
+        {
+          "type": "paragraph_block",
+          "value": "<h2>Welcome to the Wagtail Demo Site!</h2><p>If you've gotten this far, congratulations - you're running an instance of a killer content management system written for and on top of Django, <i>the framework for perfectionists with deadlines.</i></p><p>What does Wagtail get you that Django alone does not? </p><p></p><ul><li>Focus on content creators/managers, rather than developers (but developer-friendly!)</li><li>\"Page-centric\" content modeling</li><li>Beautiful, modern, intuitive user interface optimized for content people</li><li>Super-powerful hierarchical content management (\"content trees\")</li><li>User- and group-based permissions system attached to content hierarchies</li><li>Flexible image resizing with a ton of image display helpers</li><li>Innovative \"<a href=\"https://torchbox.com/blog/rich-text-fields-and-faster-horses/\">StreamFields</a>\" as an alternative to traditional \"anything goes\" rich text fields</li><li>Intuitive choosers for embedded Pages, Images, Documents and other content</li><li>Native integration with ElasticSearch to help you build powerful search features</li><li>Template tags to help create image renditions, smart links, and to navigate content trees</li></ul><p>If you're new to Wagtail, there are two primary paths to learning:</p><p></p><ul><li>The source code that powers this demo site</li><li>The official <a href=\"https://docs.wagtail.org/en/stable/getting_started/index.html\">tutorial</a></li></ul><p></p><p></p>",
+          "id": "57cc345c-4959-4fae-b55c-75c6c7f41022"
+        }
+      ]
+    },
+    "children": {}
+  }
+]
